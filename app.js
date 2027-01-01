@@ -54,6 +54,12 @@ const I18N = {
     contactTitle: 'Direct Business Channels',
     contactDesc: 'Fastest response on WhatsApp Business for agency briefs, real estate partnerships, or custom ERP/IT architecture.',
     copyBtn: 'Copy Email',
+      cWhatsapp: 'WhatsApp Business (EM & Direct)',
+      cEmail: 'Email',
+      cLinkedin: 'LinkedIn Profile',
+      cGithub: 'GitHub Engineering',
+      cAgency: 'Marketing Agency',
+      cTech: 'Tech & Systems Practice',
     copiedToast: 'Email copied: 01326567536m@gmail.com',
     drawerClose: 'Close',
     dRole: 'Role',
@@ -92,7 +98,7 @@ const I18N = {
     mktDesc: 'إدارة حملات Meta Ads، ضبط التتبع (Pixel / CAPI / GA4)، بناء الهويات البصرية المخصصة لكل قطاع، إنتاج الريلز، وكتابة محتوى بيعي طبيعي في مصر والسعودية والكويت والإمارات.',
     techTitle: 'هندسة الأنظمة والبرمجيات والاتصالات',
     techDesc: 'بناء أنظمة ERP/POS تعمل أوفلاين ومملوكة للعميل، متاجر Native PHP بربط Paymob، شبكات Cisco CCNA، أنظمة مراقبة Dahua 5MP، ونماذج Embedded و IoT في هندسة حورس.',
-    isolationNote: '<strong>قاعدة الفصل الصارم:</strong> تعمل <em>EM Marketing</em> و <em>ALASMAR TECH</em> بهويتين منفصلتين تماماً دون أي خلط. والخبرة السابقة في <em>Life Media Production</em> (سبتمبر 2024 – يونيو 2026) تُعرض كمسار وظيفي سابق ولا تُنسب أبداً لوكالة EM Marketing.',
+    isolationNote: '<strong>قاعدة الفصل الصارم:</strong> تعمل <em>EM Marketing</em> و <em>ALASMAR TECH</em> بهويتين منفصلتين تمامًا دون أي خلط. والخبرة السابقة في <em>Life Media Production</em> (سبتمبر 2024 – يونيو 2026) تُعرض كمسار وظيفي سابق ولا تُنسب أبدًا لوكالة EM Marketing.',
 
     workHeading: 'دراسات حالة وأعمال حقيقية موثّقة',
     workSub: 'اضغط على أي مشروع لاستعراض الصور الفعلية، القرارات الهندسية أو التسويقية، والنتائج المثبتة بالأرقام.',
@@ -106,7 +112,7 @@ const I18N = {
     expHeading: 'السجل المهني والأدوات المطوّرة',
     expSub: 'مسار عملي متدرج منذ 2015 في فحص وصيانة الهاردوير حتى قيادة الوكالة والتسويق العقاري وهندسة الأنظمة المستقلة.',
     toolkitTitle: 'أدوات هندسية من تطوير ALASMAR TECH',
-    toolkitSub: 'أدوات عملية مبرمجة ومستخدمة ميدانياً لفحص الأجهزة وحماية البيانات واستقرار الأنظمة.',
+    toolkitSub: 'أدوات عملية مبرمجة ومستخدمة ميدانيًا لفحص الأجهزة وحماية البيانات واستقرار الأنظمة.',
 
     hubHeading: 'ملفات الـ CV وقنوات التواصل المباشر',
     hubSub: 'ثلاث نسخ احترافية للسيرة الذاتية (ATS إنجليزي Word/PDF، تنفيذية إبداعية إنجليزي، وتنفيذية عربية) بالإضافة لملف البورتفوليو الكامل بصيغة PDF.',
@@ -115,6 +121,12 @@ const I18N = {
     contactTitle: 'التواصل المباشر للشغل والشراكات',
     contactDesc: 'أسرع رد عبر واتساب بيزنس لخطط التسويق، الشراكات العقارية، أو طلبات تطوير الأنظمة والمتاجر.',
     copyBtn: 'نسخ الإيميل',
+      cWhatsapp: 'واتساب بيزنس المباشر',
+      cEmail: 'البريد الإلكتروني',
+      cLinkedin: 'حساب LinkedIn الرسمي',
+      cGithub: 'المشاريع الهندسية على GitHub',
+      cAgency: 'وكالة التسويق (EM Marketing)',
+      cTech: 'الأنظمة والتقنية (ALASMAR TECH)',
     copiedToast: 'تم نسخ الإيميل: 01326567536m@gmail.com',
     drawerClose: 'إغلاق',
     dRole: 'الدور',
@@ -178,7 +190,7 @@ const CASE_STUDIES = [
     badgeAr: 'تسويق عقاري · 9 مطورين',
     brand: 'Liwan Real Estate',
     titleEn: 'Multi-Developer Property Launch & Buyer Funnels',
-    titleAr: 'إطلاقات عقارية وجلب مشتريين لـ 9 مطورين شركاء',
+    titleAr: 'إطلاقات عقارية وجلب مشترين لـ 9 مطورين شركاء',
     summaryEn: 'Directing digital launches, scannable offer cards, and direct buyer-qualification pipelines across New Damietta, New Mansoura & Sixth Settlement.',
     summaryAr: 'قيادة حملات إطلاق المشروعات السكنية والتجارية وتصميم عروض واضحة ومسارات تأهيل عملاء في دمياط الجديدة والمنصورة الجديدة والتجمع السادس.',
     roleEn: 'Marketing Manager',
@@ -218,7 +230,7 @@ const CASE_STUDIES = [
     roleAr: 'مهندس ومطور النظام بالكامل',
     period: '2025 – 2026',
     overviewEn: 'Businesses in Egypt often suffer from unreliable internet and recurring SaaS fees. Engineered two production local-first suites from scratch—Pistage & Sonaa ERP (manufacturing BOM, S-Pen signing, ZKTeco LX50 attendance/payroll parser, Google Drive Apps Script backup) and Hadidy Store ERP (353 retail SKUs, 3,590 spare-parts references, 155 device models, PIN-isolated costs & profits, 38×25mm thermal barcode printing).',
-    overviewAr: 'بدلاً من الاشتراكات الشهرية المقيدة أو التوقف عند انقطاع الإنترنت، تم بناء نظامين كاملين من الصفر: نظام بيستاج وصنّاع (تصنيع، توقيع إلكتروني، ربط بصمة ZKTeco LX50 وحساب رواتب) ونظام حديدي ستور (353 منتج مبيع، 3,590 مرجع قطع غيار، عزل مالي بالـ PIN، وطباعة باركود 38×25mm).',
+    overviewAr: 'بدلًا من الاشتراكات الشهرية المقيدة أو التوقف عند انقطاع الإنترنت، تم بناء نظامين كاملين من الصفر: نظام بيستاج وصنّاع (تصنيع، توقيع إلكتروني، ربط بصمة ZKTeco LX50 وحساب رواتب) ونظام حديدي ستور (353 منتج مبيع، 3,590 مرجع قطع غيار، عزل مالي بالـ PIN، وطباعة باركود 38×25mm).',
     outcomesEn: [
       '100% client-owned code with zero recurring SaaS subscription lock-in.',
       '15-second real-time LAN P2P synchronization (:4848/:4948 + UDP) across desktop & executive Mobile PWA.',
@@ -247,12 +259,12 @@ const CASE_STUDIES = [
     titleEn: 'ALASMAR TECH — Brand System, Workstations & Diagnostics Suite',
     titleAr: 'علامة ALASMAR TECH — الهوية البصرية ومنظومة فحص الأجهزة',
     summaryEn: 'Strictly isolated Obsidian-Copper-Cyan tech identity paired with proprietary offline diagnostics and real unedited workstation bench verification.',
-    summaryAr: 'هوية تقنية مستقلة بالكامل تجمع بين تصوير الأجهزة الفعلي بدون تجميل AI وأدوات فحص وتجهيز مبرمجة خصيصاً لقياس صحة الهاردوير والبطارية.',
+    summaryAr: 'هوية تقنية مستقلة بالكامل تجمع بين تصوير الأجهزة الفعلي بدون تجميل AI وأدوات فحص وتجهيز مبرمجة خصيصًا لقياس صحة الهاردوير والبطارية.',
     roleEn: 'Founder & Systems Engineer',
     roleAr: 'المؤسس ومهندس الأنظمة',
     period: '2023 – Present',
     overviewEn: 'Established ALASMAR TECH (@alasmar.tech.eg) as a proof-over-hype hardware and IT brand completely separate from EM Marketing. Every curated Dell Precision, ThinkPad, and HP ZBook workstation passes a documented numeric verification using proprietary tools (ALASMAR_TECH_Laptop_Test_Lab.html & 5-second ALASMAR_TECH_Toolkit.ps1).',
-    overviewAr: 'تأسيس علامة ALASMAR TECH على مبدأ الإثبات الفني بالأرقام بدلاً من الدعاية المبالغ فيها؛ كل جهاز Workstation أو لابتوب يمر باختبار فني موثق للشاشة والصوت والكيبورد والبطارية والـ NVMe قبل التسليم.',
+    overviewAr: 'تأسيس علامة ALASMAR TECH على مبدأ الإثبات الفني بالأرقام بدلًا من الدعاية المبالغ فيها؛ كل جهاز Workstation أو لابتوب يمر باختبار فني موثق للشاشة والصوت والكيبورد والبطارية والـ NVMe قبل التسليم.',
     outcomesEn: [
       'Complete vector & raster brand kit (Split-Apex A monogram, Dark/Light lockups, Dual-Safe FB covers).',
       'Proprietary offline Laptop Test Lab + 5-second PowerShell Hardware & Battery Health report script.',
@@ -260,7 +272,7 @@ const CASE_STUDIES = [
     ],
     outcomesAr: [
       'نظام هوية بصرية كامل (شعار Split-Apex A، نسخ داكنة وفاتحة، وأغلفة متوافقة مع كل الشاشات).',
-      'أدوات فحص مبرمجة محلياً تنتج تقرير صحة هاردوير وبطارية كامل في 5 ثوانٍ.',
+      'أدوات فحص مبرمجة محليًا تنتج تقرير صحة هاردوير وبطارية كامل في 5 ثوانٍ.',
       'سياسة تصوير حقيقي 100% للأجهزة والتركيبات لبناء ثقة فورية مع العملاء.'
     ],
     stack: ['Brand Architecture', 'Dell Precision / ThinkPad', 'PowerShell', 'HWiNFO / FurMark', 'WinPE']
@@ -292,7 +304,7 @@ const CASE_STUDIES = [
       'Compliant Egyptian consumer-law copywriting and tiered 30ml / 50ml / 100ml product architecture.'
     ],
     outcomesAr: [
-      'هوية خط عربي ذهبي على أسود مطفي متفردة وخالية تماماً من أي مخالفات علامات تجارية.',
+      'هوية خط عربي ذهبي على أسود مطفي متفردة وخالية تمامًا من أي مخالفات علامات تجارية.',
       'معمارية متجر فائقة السرعة جاهزة للتتبع الإعلاني (Pixel/CAPI) والدفع عند الاستلام ثم Paymob.',
       'هيكلة باقات مقاسات واضحة (30مل للسفر، 50مل يومي، 100مل للعطر المفضل).'
     ],
@@ -541,7 +553,7 @@ const TIMELINE = [
     orgEn: 'Liwan Real Estate · New Damietta, Egypt',
     orgAr: 'ليوان للاستثمار والتسويق العقاري · دمياط الجديدة',
     descEn: 'Directing digital launches and buyer-qualification funnels across 9 partner developers in New Damietta, New Mansoura & Sixth Settlement.',
-    descAr: 'إدارة حملات إطلاق المشروعات وجلب مشتريين لـ 9 مطورين عقاريين شركاء في دمياط الجديدة والمنصورة الجديدة والتجمع السادس.'
+    descAr: 'إدارة حملات إطلاق المشروعات وجلب مشترين لـ 9 مطورين عقاريين شركاء في دمياط الجديدة والمنصورة الجديدة والتجمع السادس.'
   },
   {
     periodEn: '2023 – Present',
@@ -603,12 +615,12 @@ const TOOLS = [
   {
     name: 'ALASMAR_Drive_Shield.ps1',
     en: 'SID-based NTFS ACL USB shield protecting service flash drives & external HDDs from Autorun/shortcut malware using an isolated Dropzone.',
-    ar: 'أداة حماية الفلاشات والأقراص الخارجية بصلاحيات NTFS ACL مع منطقة نقل معزولة تمنع انتقال فيروسات الفلاشات تلقائياً.'
+    ar: 'أداة حماية الفلاشات والأقراص الخارجية بصلاحيات NTFS ACL مع منطقة نقل معزولة تمنع انتقال فيروسات الفلاشات تلقائيًا.'
   },
   {
     name: 'Set-DellBatteryBypass.ps1 & AntigravityAwake.exe',
     en: 'Dell BIOS 75–80% battery charge bypass paired with a C# Win32 power daemon managing AC/battery profiles and EcoQoS automatically.',
-    ar: 'ضبط حد شحن بطاريات Dell عند 75–80% عبر BIOS مع خدمة C# Win32 ذكية لإدارة الطاقة وتبديل أوضاع الشاحن والبطارية تلقائياً.'
+    ar: 'ضبط حد شحن بطاريات Dell عند 75–80% عبر BIOS مع خدمة C# Win32 ذكية لإدارة الطاقة وتبديل أوضاع الشاحن والبطارية تلقائيًا.'
   }
 ];
 
